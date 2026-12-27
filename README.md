@@ -2,7 +2,7 @@
 
 The skills in this repository complement ArtCraft MCP. They give coding agents instructions and tools for working with FilmCraft, PhotoCraft and EffectCraft on your Mac.
 
-## TL;DR — artcraft-live
+## artcraft-live
 
 [**artcraft-live**](.agents/skills/artcraft-live/SKILL.md) lets your agent inspect and edit the project you already have open. You can watch changes appear in the same window and save them there.
 
