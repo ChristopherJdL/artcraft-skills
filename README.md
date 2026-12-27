@@ -1,6 +1,6 @@
 # ArtCraft Skills
 
-<a href="https://www.getartcraft.com/"><img src=".github/assets/download-artcraft.png" alt="Download ArtCraft" width="206" height="28"></a>
+<a href="https://www.getartcraft.com/"><img src=".github/assets/download-artcraft.png" alt="Download ArtCraft" width="158" height="28"></a>
 
 The skills in this repository complement ArtCraft MCP. They give coding agents instructions and tools for working with FilmCraft, PhotoCraft and EffectCraft on your Mac.
 
