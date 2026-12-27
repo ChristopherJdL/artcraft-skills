@@ -1,6 +1,6 @@
 # ArtCraft Skills
 
-[![Download ArtCraft](https://img.shields.io/badge/Download-ArtCraft-2455CE?style=for-the-badge&labelColor=F1F5FF&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMiIgZGF0YS1uYW1lPSJMYXllciAyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTYuMzQgOTcuNSI%2BCiAgPGRlZnM%2BCiAgICA8c3R5bGU%2BCiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbDogIzRlN2JmYjsKICAgICAgfQogICAgPC9zdHlsZT4KICA8L2RlZnM%2BCiAgPGcgaWQ9IkxheWVyXzEtMiIgZGF0YS1uYW1lPSJMYXllciAxIj4KICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTEwNC4yOCw0OS40OUw4MS41NSwwaC0zMS4yM2wtMy4xNyw0Ljc2TDE0Ljc1LDUzLjYzLDAsNzUuODVsMjEuNTUsMjEuNTUsNjMuNzktMzYuOTQsMTYuOTksMzcuMDQsMTQuMDEtMjEuNzQtMTIuMDYtMjYuMjdaTTMyLjg5LDY1LjY2bDMyLjQyLTQ4Ljg3LDEwLjkxLDIzLjc3LTQzLjMyLDI1LjA5WiIvPgogIDwvZz4KPC9zdmc%2B)](https://www.getartcraft.com/)
+<a href="https://www.getartcraft.com/"><img src=".github/assets/download-artcraft.png" alt="Download ArtCraft" width="203" height="28"></a>
 
 The skills in this repository complement ArtCraft MCP. They give coding agents instructions and tools for working with FilmCraft, PhotoCraft and EffectCraft on your Mac.
 
