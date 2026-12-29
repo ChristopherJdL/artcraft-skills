@@ -14,7 +14,13 @@ I built this skill because I kept running into a limitation with the current Art
 
 Run your agent locally on the same Mac as ArtCraft. You’ll need Git, Python 3.10 or newer, and the app you want to control in `/Applications`. Install its matching CLI in `~/.local/bin` (`filmcraft-cli`, `photocraft-cli` or `effectcraft-cli`). The helper uses the Python standard library.
 
-## Install in a project
+## Automatic loading in ChatGPT and Codex
+
+When you open this repository as a local workspace in ChatGPT with Codex and start a new Astra conversation, [AGENTS.md](AGENTS.md) tells the agent to read `artcraft-live` before the first task. You can ask in plain language without naming the skill. Reading the guide leaves your apps untouched.
+
+If you’re working in this repository, skip to [Try it](#try-it). To use the skill in another project, install it there first.
+
+## Install in another project
 
 Open Terminal in the folder where you work on your ArtCraft projects. Run these commands once to download the skills into a temporary directory.
 
@@ -35,6 +41,12 @@ mkdir -p .agents/skills
 test -e .agents/skills/artcraft-live || cp -R "$skill" .agents/skills/
 ```
 
+**For the same startup behavior in Codex**, add the following line to your project’s root [AGENTS.md](https://developers.openai.com/codex/guides/agents-md/), keeping any existing instructions. The commands above copy only the skill folder.
+
+> At the start of each conversation, read `.agents/skills/artcraft-live/SKILL.md` before the first task. Do not launch or contact an app just to load the guide.
+
+Start a new conversation in that project to pick up the instruction.
+
 ### Claude Code
 
 [Claude Code](https://code.claude.com/docs/en/skills) looks for project skills in `.claude/skills/`.
@@ -50,7 +62,8 @@ Open the project folder in your agent and start a new session. With FilmCraft op
 
 | Agent | Prompt |
 | --- | --- |
-| Codex | `$artcraft-live Which FilmCraft project and sequence are active? Don’t change anything.` |
+| ChatGPT or Codex with the startup instruction | `Which FilmCraft project and sequence are active? Don’t change anything.` |
+| Codex, explicit invocation | `$artcraft-live Which FilmCraft project and sequence are active? Don’t change anything.` |
 | Claude Code | `/artcraft-live Which FilmCraft project and sequence are active? Don’t change anything.` |
 | Cursor | In Agent chat, select `/artcraft-live` and ask `Which FilmCraft project and sequence are active? Don’t change anything.` |
 
